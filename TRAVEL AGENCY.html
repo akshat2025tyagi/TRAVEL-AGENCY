@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8" />
+ <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+ <title>WanderWorld Travels (India)</title>
+ <!-- Load Tailwind CSS -->
+ <script src="https://cdn.tailwindcss.com"></script>
+ <!-- Load Inter Font -->
+ <link
+href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=s
+wap" rel="stylesheet">
+ <style>
+ /* Custom styles for the scrolling header effect and transitions */
+ body {
+ font-family: 'Inter', sans-serif;
+ margin: 0;
+ }
+ #header {
+ transition: background-color 0.4s ease, padding 0.4s ease, backdrop-filter
+0.4s ease;
+ background-color: transparent;
+ }
+ #header.scrolled {
+ background-color: rgba(17, 24, 39, 0.8); /* Dark Gray with opacity */
+ padding: 0.5rem 2.5rem; /* Adjusted padding */
+ backdrop-filter: blur(8px);
+ }
+ .hero {
+ /* New Hero Background: Reflecting Indian travel (using Taj Mahal as a proxy)
+*/
+ background:
+url('https://images.unsplash.com/photo-1616140510165-8b3870624a04') center/cover
+no-repeat;
+ text-shadow: 0 2px 8px rgba(0,0,0,0.8);
+ }
+ .card-img-container {
+ /* Ensure image size consistency */
+ height: 12rem;
+ }
+ </style>
+</head>
+<body class="bg-gray-50">
+<header id="header" class="fixed top-0 left-0 right-0 w-full px-4 sm:px-6 md:px-10
+py-4 flex justify-between items-center z-50 text-white">
+ <h2 class="text-2xl font-extrabold tracking-tight">WanderWorld Travels</h2>
+ <nav class="hidden md:flex space-x-6 font-semibold">
+ <a href="#packages" class="hover:text-indigo-400 transition
+duration-150">Packages</a>
+ <a href="#tips" class="hover:text-indigo-400 transition duration-150">Travel
+Tips</a>
+ <a href="#gallery" class="hover:text-indigo-400 transition
+duration-150">Gallery</a>
+ </nav>
+ <!-- Mobile Menu Button (Optional: can be expanded later) -->
+ <button class="md:hidden text-white p-2 rounded-full hover:bg-white
+hover:bg-opacity-20 transition duration-150">
+ <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round"
+stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+ </button>
+</header>
+<div class="hero h-screen flex justify-center items-center text-center">
+ <div class="p-4 sm:p-8">
+ <h1 class="text-5xl sm:text-7xl font-black mb-4">Discover Your Next
+Adventure</h1>
+ <p class="text-xl sm:text-2xl font-light">Find serenity and excitement in the
+world's most beautiful corners.</p>
+ <a href="#packages" class="mt-8 inline-block px-8 py-3 bg-indigo-600 text-white
+font-bold rounded-full shadow-lg hover:bg-indigo-700 transition duration-300
+transform hover:scale-105">
+ Explore Packages
+ </a>
+ </div>
+</div>
+<section id="packages" class="py-16 px-4 sm:px-10 lg:px-20 bg-white">
+ <h2 class="text-4xl font-extrabold text-gray-900 mb-10 text-center">Exclusive
+Tour Packages</h2>
+
+ <!-- Responsive Grid for Packages -->
+ <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+ <!-- Package 1: Golden Triangle -->
+ <div class="card bg-white rounded-xl shadow-xl overflow-hidden transition-all
+duration-300 hover:shadow-2xl hover:scale-[1.02]">
+ <div class="card-img-container">
+ <!-- Image of Taj Mahal -->
+ <img src="https://images.unsplash.com/photo-1564507579625-78e72753a8af"
+alt="Taj Mahal at sunrise" class="w-full h-full object-cover">
+ </div>
+ <div class="card-content p-6">
+ <h3 class="text-2xl font-bold text-indigo-700 mb-2">The Golden
+Triangle</h3>
+ <p class="text-gray-600">7 days exploring Delhi, Agra (Taj Mahal), and the
+royal city of Jaipur.</p>
+ <div class="mt-4 flex justify-between items-center">
+ <!-- Price converted to Indian Rupees (approx. ₹2,50,000) -->
+ <span class="text-lg font-semibold
+text-gray-800">₹2,50,000/person</span>
+ <a href="#" class="book-btn px-5 py-2 bg-indigo-600 text-white
+font-semibold rounded-lg hover:bg-indigo-700 transition duration-150
+shadow-md">Book Now</a>
+ </div>
+ </div>
+ </div>
+ <!-- Package 2: Himalayan Adventure -->
+ <div class="card bg-white rounded-xl shadow-xl overflow-hidden transition-all
+duration-300 hover:shadow-2xl hover:scale-[1.02]">
+ <div class="card-img-container">
+ <!-- Image of mountains/Ladakh -->
+ <img src="https://images.unsplash.com/photo-1548074852-c07a34493392"
+alt="Himalayan mountains in Ladakh" class="w-full h-full object-cover">
+ </div>
+ <div class="card-content p-6">
+ <h3 class="text-2xl font-bold text-indigo-700 mb-2">Himalayan
+Expedition</h3>
+ <p class="text-gray-600">10 days of high-altitude adventure in Ladakh and
+Spiti Valley.</p>
+ <div class="mt-4 flex justify-between items-center">
+ <!-- Price converted to Indian Rupees (approx. ₹1,55,000) -->
+ <span class="text-lg font-semibold
+text-gray-800">₹1,55,000/person</span>
+ <a href="#" class="book-btn px-5 py-2 bg-indigo-600 text-white
+font-semibold rounded-lg hover:bg-indigo-700 transition duration-150
+shadow-md">Book Now</a>
+ </div>
+ </div>
+ </div>
+ <!-- Package 3: Southern India -->
+ <div class="card bg-white rounded-xl shadow-xl overflow-hidden transition-all
+duration-300 hover:shadow-2xl hover:scale-[1.02]">
+ <div class="card-img-container">
+ <!-- Image of Kerala Backwaters -->
+ <img src="https://images.unsplash.com/photo-1588661601053-5684f88e1a17"
+alt="Kerala backwaters houseboat" class="w-full h-full object-cover">
+ </div>
+ <div class="card-content p-6">
+ <h3 class="text-2xl font-bold text-indigo-700 mb-2">Kerala Backwaters &
+Beaches</h3>
+ <p class="text-gray-600">A tranquil 6-day journey through God's Own
+Country.</p>
+ <div class="mt-4 flex justify-between items-center">
+ <!-- Price converted to Indian Rupees (approx. ₹1,75,000) -->
+ <span class="text-lg font-semibold
+text-gray-800">₹1,75,000/person</span>
+ <a href="#" class="book-btn px-5 py-2 bg-indigo-600 text-white
+font-semibold rounded-lg hover:bg-indigo-700 transition duration-150
+shadow-md">Book Now</a>
+ </div>
+ </div>
+ </div>
+ </div>
+</section>
+<section id="tips" class="py-16 px-4 sm:px-10 lg:px-20 bg-gray-100">
+ <h2 class="text-4xl font-extrabold text-gray-900 mb-8 text-center">Essential
+Travel Tips</h2>
+ <div class="max-w-3xl mx-auto bg-white p-8 rounded-xl shadow-lg">
+ <ul class="space-y-4 list-disc list-inside text-lg text-gray-700">
+ <li><span class="font-semibold text-indigo-600">Stay Powered:</span> Carry a
+power bank and a universal adapter for all your devices.</li>
+ <li><span class="font-semibold text-indigo-600">Go Digital:</span> Keep your
+important documents (passport, visa) backed up digitally and accessible
+offline.</li>
+ <li><span class="font-semibold text-indigo-600">Communicate:</span> Learn a
+few essential phrases of the local language—it goes a long way.</li>
+ <li><span class="font-semibold text-indigo-600">Pack Smart:</span> Travel
+light by utilizing rolling techniques and space-saving bags.</li>
+ <li><span class="font-semibold text-indigo-600">Insurance First:</span>
+Always ensure you have comprehensive travel insurance before departure.</li>
+ </ul>
+ </div>
+</section>
+<section id="gallery" class="py-16 px-4 sm:px-10 lg:px-20">
+ <h2 class="text-4xl font-extrabold text-gray-900 mb-10 text-center">Destination
+Gallery</h2>
+ <div class="gallery-grid grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6">
+ <!-- Image 1: Taj Mahal -->
+ <img src="https://images.unsplash.com/photo-1564507579625-78e72753a8af"
+alt="Taj Mahal, India" class="rounded-xl object-cover h-48 w-full shadow-lg
+transform hover:scale-105 transition duration-300 cursor-pointer" />
+ <!-- Image 2: Hampi/South Temple -->
+ <img src="https://images.unsplash.com/photo-1596701042733-d92257205164"
+alt="Ancient temples in Hampi" class="rounded-xl object-cover h-48 w-full shadow-lg
+transform hover:scale-105 transition duration-300 cursor-pointer" />
+ <!-- Image 3: Kerala Backwaters -->
+ <img src="https://images.unsplash.com/photo-1588661601053-5684f88e1a17"
+alt="Kerala backwaters houseboat" class="rounded-xl object-cover h-48 w-full
+shadow-lg transform hover:scale-105 transition duration-300 cursor-pointer" />
+ <!-- Image 4: Jaipur Palace -->
+ <img src="https://images.unsplash.com/photo-1587814460505-1a8505500b52"
+alt="Hawa Mahal in Jaipur" class="rounded-xl object-cover h-48 w-full shadow-lg
+transform hover:scale-105 transition duration-300 cursor-pointer" />
+ </div>
+</section>
+<footer class="bg-gray-900 text-white py-8 px-4 sm:px-10 lg:px-20">
+ <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between
+items-center text-center md:text-left">
+ <p class="text-2xl font-bold mb-4 md:mb-0">WanderWorld</p>
+ <div class="space-x-6 text-sm">
+ <a href="#" class="hover:text-indigo-400 transition
+duration-150">Privacy Policy</a>
+ <a href="#" class="hover:text-indigo-400 transition duration-150">Terms
+of Use</a>
+ <a href="#" class="hover:text-indigo-400 transition
+duration-150">Contact Us</a>
+ </div>
+ </div>
+ <div class="max-w-6xl mx-auto border-t border-gray-700 mt-6 pt-6 text-center">
+ <p class="text-xs text-gray-400">&copy; 2024 WanderWorld Travels. All
+rights reserved.</p>
+ </div>
+</footer>
+<script>
+ // Script to handle the header background change on scroll
+ const header = document.getElementById('header');
+ window.addEventListener('scroll', () => {
+ if (window.scrollY > 50) {
+ // Add a class that triggers the transition to a darker, blurred background
+ header.classList.add('scrolled', 'shadow-xl');
+ } else {
+ // Remove the class to go back to transparent
+ header.classList.remove('scrolled', 'shadow-xl');
+ }
+ });
+</script>
+</body>
